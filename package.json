@@ -56,7 +56,25 @@
 		"react": "^18.3",
 		"react-dom": "^18.3",
 		"serialize-javascript": "^7.0.5",
-		"uuid": "^11.1.1"
+		"uuid": "^11.1.1",
+		"@wordpress/create-block": {
+			"rimraf": "^6.1.3"
+		},
+		"markdownlint-cli": {
+			"js-yaml": "^5.5.0",
+			"smol-toml": "^1.9.1",
+			"minimatch": "^11.0.10"
+		},
+		"markdownlint": {
+			"micromark-extension-math": {
+				"katex": "^0.19.1"
+			}
+		},
+		"socket.io-client": {
+			"engine.io-client": {
+				"ws": "^8.23.1"
+			}
+		}
 	},
 	"scripts": {
 		"dist": "NODE_ENV=production wp-scripts build --webpack-src-dir=$npm_package_config_coreThemeBlocksDir",
