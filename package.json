@@ -55,8 +55,6 @@
 	"overrides": {
 		"react": "^18.3",
 		"react-dom": "^18.3",
-		"serialize-javascript": "^7.0.5",
-		"uuid": "^11.1.1",
 		"@wordpress/create-block": {
 			"rimraf": "^6.1.3"
 		},
