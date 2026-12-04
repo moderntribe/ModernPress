@@ -30,14 +30,11 @@ const pkg = require( './package.json' );
  * Replicates WP-Scripts config for CSS Nano.
  */
 const cssNanoConfig = {
-	preset: [
-		'default',
-		{
-			discardComments: {
-				removeAll: true,
-			},
+	options: {
+		discardComments: {
+			removeAll: true,
 		},
-	],
+	},
 };
 
 const plugins = [
