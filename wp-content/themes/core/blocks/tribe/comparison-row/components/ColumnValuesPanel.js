@@ -6,11 +6,11 @@ import InspectorCell from './InspectorCell';
 /**
  * Sidebar panel listing per-column cell controls for a feature row.
  *
- * @param {Object}   root0
- * @param {Array}    root0.columns       Parent table column definitions.
- * @param {Array}    root0.syncedCells   Cells normalized to the column count.
- * @param {Function} root0.onSetCellType Updates only a cell's type.
- * @param {Function} root0.onUpdateCell  Merges partial cell attribute changes.
+ * @param {Object}                                     root0
+ * @param {Array}                                      root0.columns       Parent table column definitions.
+ * @param {Array}                                      root0.syncedCells   Cells normalized to the column count.
+ * @param {( index: number, type: string ) => void}    root0.onSetCellType Updates only a cell's type.
+ * @param {( index: number, changes: Object ) => void} root0.onUpdateCell  Merges partial cell attribute changes.
  */
 export default function ColumnValuesPanel( {
 	columns,

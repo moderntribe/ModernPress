@@ -17,15 +17,15 @@ const DEFAULT_EXCLUDED_TYPES = [
  * A reusable post search field that queries posts on-demand as the user types,
  * rather than preloading all posts (which is limited to 100 per request).
  *
- * @param {Object}   props
- * @param {Array}    props.value          - Currently selected posts as [{id, value}] objects.
- * @param {Function} props.onChange       - Callback with updated selected posts array.
- * @param {string}   props.label          - Field label.
- * @param {string}   props.placeholder    - Input placeholder text.
- * @param {Array}    props.excludedTypes  - Post type slugs to exclude from search.
- * @param {Array}    props.excludeIds     - Post IDs to exclude from results.
- * @param {number}   props.perPage        - Number of results per post type per query.
- * @param {number}   props.maxSuggestions - Maximum suggestions shown in dropdown.
+ * @param {Object}                   props
+ * @param {Array}                    props.value          - Currently selected posts as [{id, value}] objects.
+ * @param {( posts: Array ) => void} props.onChange       - Callback with updated selected posts array.
+ * @param {string}                   props.label          - Field label.
+ * @param {string}                   props.placeholder    - Input placeholder text.
+ * @param {Array}                    props.excludedTypes  - Post type slugs to exclude from search.
+ * @param {Array}                    props.excludeIds     - Post IDs to exclude from results.
+ * @param {number}                   props.perPage        - Number of results per post type per query.
+ * @param {number}                   props.maxSuggestions - Maximum suggestions shown in dropdown.
  */
 export default function PostSearchField( {
 	value = [],

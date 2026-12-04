@@ -20,9 +20,9 @@ const ready = ( fn ) => {
 /**
  * @function triggerCustomEvent
  * @description Trigger a custom event
- * @param {string} type   The event type
- * @param {Node}   el     The element on which to emit the event
- * @param {*}      detail Any details to pass along with the event
+ * @param {string}  type   The event type
+ * @param {Node}    el     The element on which to emit the event
+ * @param {unknown} detail Any details to pass along with the event
  */
 const triggerCustomEvent = ( type, el = document, detail = {} ) => {
 	// Event type is required
