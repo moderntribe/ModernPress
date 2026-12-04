@@ -78,5 +78,12 @@
 		"packages-update": "wp-scripts packages-update",
 		"check-engines": "wp-scripts check-engines",
 		"check-licenses": "wp-scripts check-licenses"
+	},
+	"allowScripts": {
+		"lefthook@2.2.4": true,
+		"@parcel/watcher@2.6.0": true,
+		"core-js": false,
+		"core-js-pure": false,
+		"fsevents": false
 	}
 }
