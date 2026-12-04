@@ -9,14 +9,14 @@ import CellSummary from './CellSummary';
  * Renders a single row's editor chrome: drag handle, label, delete control,
  * and optional cell summary for feature rows.
  *
- * @param {Object}      root0
- * @param {Object}      root0.row               Row data including type, label, and cells.
- * @param {Array}       root0.rows              Full row list for nesting context.
- * @param {number}      root0.rowIndex          Position of this row in the list.
- * @param {Array}       root0.columns           Table column definitions.
- * @param {boolean}     [root0.isPreview]       When true, renders a non-interactive drag preview.
- * @param {Function}    root0.onDeleteRow       Removes the row by client id.
- * @param {Object|null} [root0.dragHandleProps] dnd-kit attributes and listeners for the drag handle.
+ * @param {Object}                       root0
+ * @param {Object}                       root0.row               Row data including type, label, and cells.
+ * @param {Array}                        root0.rows              Full row list for nesting context.
+ * @param {number}                       root0.rowIndex          Position of this row in the list.
+ * @param {Array}                        root0.columns           Table column definitions.
+ * @param {boolean}                      [root0.isPreview]       When true, renders a non-interactive drag preview.
+ * @param {( clientId: string ) => void} root0.onDeleteRow       Removes the row by client id.
+ * @param {Object|null}                  [root0.dragHandleProps] dnd-kit attributes and listeners for the drag handle.
  */
 export default function RowItemContent( {
 	row,

@@ -9,11 +9,11 @@ import {
 /**
  * Sidebar controls for editing the currently selected plan column.
  *
- * @param {Object}   root0
- * @param {Object}   root0.selectedColumn      Column being edited, if any.
- * @param {number}   root0.selectedColumnIndex Index of the selected column.
- * @param {boolean}  root0.showFooterCtas      Whether CTA fields should be shown.
- * @param {Function} root0.onUpdateColumn      Merges partial changes into a column.
+ * @param {Object}                                     root0
+ * @param {Object}                                     root0.selectedColumn      Column being edited, if any.
+ * @param {number}                                     root0.selectedColumnIndex Index of the selected column.
+ * @param {boolean}                                    root0.showFooterCtas      Whether CTA fields should be shown.
+ * @param {( index: number, changes: Object ) => void} root0.onUpdateColumn      Merges partial changes into a column.
  */
 export default function ColumnInspectorPanel( {
 	selectedColumn,

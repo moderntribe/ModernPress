@@ -11,7 +11,7 @@ const el = {};
  *
  * @description Callback function for when an element comes into view
  *
- * @param {*} entries
+ * @param {IntersectionObserverEntry[]} entries
  */
 const handleIntersection = ( entries ) => {
 	entries.forEach( ( entry ) => {

@@ -7,12 +7,12 @@ import { CSS } from '@dnd-kit/utilities';
 /**
  * Sortable column header chip with drag, select, and delete controls.
  *
- * @param {Object}   root0
- * @param {Object}   root0.column         Column definition object.
- * @param {number}   root0.index          Column position in the table.
- * @param {boolean}  root0.isSelected     Whether this column is active in the sidebar.
- * @param {Function} root0.onSelect       Selects the column for editing.
- * @param {Function} root0.onRemoveColumn Removes the column by index.
+ * @param {Object}                    root0
+ * @param {Object}                    root0.column         Column definition object.
+ * @param {number}                    root0.index          Column position in the table.
+ * @param {boolean}                   root0.isSelected     Whether this column is active in the sidebar.
+ * @param {( id: string ) => void}    root0.onSelect       Selects the column for editing.
+ * @param {( index: number ) => void} root0.onRemoveColumn Removes the column by index.
  */
 export default function SortableColumnChip( {
 	column,

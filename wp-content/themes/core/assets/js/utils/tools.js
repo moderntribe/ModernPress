@@ -6,8 +6,8 @@
 /**
  * @function debounce
  * @description Run a callback after a specified wait duration.
- * @param {Function} callback
- * @param {number}   wait
+ * @param {( ...args: unknown[] ) => void} callback
+ * @param {number}                         wait
  */
 
 export const debounce = ( callback, wait = 200 ) => {
