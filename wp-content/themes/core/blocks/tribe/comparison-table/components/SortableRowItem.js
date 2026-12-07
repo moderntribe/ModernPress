@@ -7,15 +7,15 @@ import RowItemContent from './RowItemContent';
 /**
  * Sortable wrapper that applies section styling and selection state to a row.
  *
- * @param {Object}   root0
- * @param {Object}   root0.row                   Row data including clientId.
- * @param {Array}    root0.rows                  Full row list.
- * @param {number}   root0.rowIndex              Position of this row in the list.
- * @param {Array}    root0.columns               Table column definitions.
- * @param {boolean}  root0.isSelected            Whether this row is the active block.
- * @param {boolean}  root0.isHiddenWhileDragging Hides the source item during drag.
- * @param {Function} root0.onSelect              Selects the row block in the editor.
- * @param {Function} root0.onDeleteRow           Removes the row by client id.
+ * @param {Object}                       root0
+ * @param {Object}                       root0.row                   Row data including clientId.
+ * @param {Array}                        root0.rows                  Full row list.
+ * @param {number}                       root0.rowIndex              Position of this row in the list.
+ * @param {Array}                        root0.columns               Table column definitions.
+ * @param {boolean}                      root0.isSelected            Whether this row is the active block.
+ * @param {boolean}                      root0.isHiddenWhileDragging Hides the source item during drag.
+ * @param {( clientId: string ) => void} root0.onSelect              Selects the row block in the editor.
+ * @param {( clientId: string ) => void} root0.onDeleteRow           Removes the row by client id.
  */
 export default function SortableRowItem( {
 	row,

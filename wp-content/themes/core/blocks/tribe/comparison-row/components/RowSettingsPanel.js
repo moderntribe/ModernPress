@@ -4,11 +4,11 @@ import { PanelBody, SelectControl, TextControl } from '@wordpress/components';
 /**
  * Sidebar panel for a row's type and label.
  *
- * @param {Object}   root0
- * @param {string}   root0.rowType         Current row type (`category` or `feature`).
- * @param {string}   root0.label           Row label shown in the table.
- * @param {Function} root0.onChangeRowType Updates the row type.
- * @param {Function} root0.onChangeLabel   Updates the row label.
+ * @param {Object}                    root0
+ * @param {string}                    root0.rowType         Current row type (`category` or `feature`).
+ * @param {string}                    root0.label           Row label shown in the table.
+ * @param {( value: string ) => void} root0.onChangeRowType Updates the row type.
+ * @param {( value: string ) => void} root0.onChangeLabel   Updates the row label.
  */
 export default function RowSettingsPanel( {
 	rowType,
