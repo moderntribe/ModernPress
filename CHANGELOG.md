@@ -7,6 +7,7 @@ item (Added, Changed, Depreciated, Removed, Fixed, Security).
 ## [2026.12]
 
 - Chore: Composer & npm package updates, including WP-CLI bundle 3 and major `@wordpress/*`, `cssnano` and `postcss-import` bumps; npm audit findings resolved via scoped overrides and `allowScripts`.
+- Chore: Replaced bare `{Function}` / `{*}` jsdoc types with specific types to clear lint warnings.
 
 ## [2026.11]
 

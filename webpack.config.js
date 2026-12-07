@@ -58,7 +58,7 @@ const assetEntryPoints = () => {
  * We want to support block.json entry points within subdirectories of the theme
  * blocks directory, and we can safely ignore other legacy entry point formats.
  *
- * @return {{}|undefined}	An object of block entry points or undefined of there are none.
+ * @return {Object|undefined}	An object of block entry points or undefined of there are none.
  */
 const blockEntryPoints = () => {
 	/**

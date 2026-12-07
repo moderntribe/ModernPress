@@ -42,10 +42,10 @@ import './editor.pcss';
  * Editor UI for the comparison table block: column bar, row list, preview,
  * and sidebar controls. Row content is edited via child comparison-row blocks.
  *
- * @param {Object}   root0
- * @param {string}   root0.clientId      Block client id.
- * @param {Object}   root0.attributes    Table block attributes.
- * @param {Function} root0.setAttributes Updates table block attributes.
+ * @param {Object}                         root0
+ * @param {string}                         root0.clientId      Block client id.
+ * @param {Object}                         root0.attributes    Table block attributes.
+ * @param {( attributes: Object ) => void} root0.setAttributes Updates table block attributes.
  */
 export default function Edit( { clientId, attributes, setAttributes } ) {
 	const blockProps = useBlockProps( {

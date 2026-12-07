@@ -17,13 +17,13 @@ import SortableColumnChip from './SortableColumnChip';
 /**
  * Horizontal bar of sortable column chips with an add-column action.
  *
- * @param {Object}   props
- * @param {Array}    props.columns          Table column definitions.
- * @param {string}   props.selectedColumnId Id of the column open in the sidebar.
- * @param {Function} props.onSelectColumn   Selects a column for editing.
- * @param {Function} props.onRemoveColumn   Removes a column by index.
- * @param {Function} props.onAddColumn      Appends a new column.
- * @param {Function} props.onColumnDragEnd  Handles dnd-kit column reorder events.
+ * @param {Object}                    props
+ * @param {Array}                     props.columns          Table column definitions.
+ * @param {string}                    props.selectedColumnId Id of the column open in the sidebar.
+ * @param {( id: string ) => void}    props.onSelectColumn   Selects a column for editing.
+ * @param {( index: number ) => void} props.onRemoveColumn   Removes a column by index.
+ * @param {() => void}                props.onAddColumn      Appends a new column.
+ * @param {( event: Object ) => void} props.onColumnDragEnd  Handles dnd-kit column reorder events.
  */
 export default function ColumnBar( {
 	columns,
