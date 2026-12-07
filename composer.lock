@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7ce0d69002a639db118afdafd41a0547",
+    "content-hash": "9b609d6be4c240eb56b468815a882d34",
     "packages": [
         {
             "name": "block-editor-custom-alignments/block-editor-custom-alignments",
