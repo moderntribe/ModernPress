@@ -73,7 +73,7 @@ const supportedOptions = ( name ) => {
 };
 
 /**
- * Extend the alignment schema and preserve paragraph text alignment.
+ * Extend the alignment schema and preserve native block editing behavior.
  *
  * @param {Object} block Registered block settings.
  * @return {Object} Updated block settings.
@@ -104,6 +104,21 @@ const extendAlignAttribute = ( block ) => {
 					{ ...props }
 					attributes={
 						hideAlign
+							? { ...props.attributes, align: 'wide' }
+							: props.attributes
+					}
+				/>
+			);
+		};
+	} else if ( block.name === 'core/image' && edit ) {
+		// Reuse native resizing behavior without changing the saved alignment.
+		const ImageEdit = edit;
+		edit = function CustomAlignmentImageEdit( props ) {
+			return (
+				<ImageEdit
+					{ ...props }
+					attributes={
+						slugs.includes( props.attributes.align )
 							? { ...props.attributes, align: 'wide' }
 							: props.attributes
 					}
@@ -292,7 +307,13 @@ const withCustomAlignmentControl = createHigherOrderComponent(
 				icon: option.icon,
 				isActive: attributes.align === option.slug,
 				role: 'menuitemradio',
-				onClick: () => setAttributes( { align: option.slug } ),
+				onClick: () =>
+					setAttributes( {
+						align:
+							attributes.align === option.slug
+								? undefined
+								: option.slug,
+					} ),
 			} ) );
 
 			return (

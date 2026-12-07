@@ -139,6 +139,8 @@ class Custom_Alignments {
 			$width = $layout['width'];
 			$css  .= ":root{--tribe--style--global--$slug-size:$width;}";
 			$css  .= ":is(.is-layout-constrained,.is-root-container) > .align$slug.align$slug{max-width:$width;}";
+			$css  .= ".wp-block-image.align$slug > a{width:100%;}";
+			$css  .= ".wp-block-image.align$slug img{height:auto;width:100%;}";
 			$css  .= "body.editor-styles-wrapper .align$slug > .components-resizable-box__container{max-width:100%!important;max-height:unset!important;}";
 		}
 
