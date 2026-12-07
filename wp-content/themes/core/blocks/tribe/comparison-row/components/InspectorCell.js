@@ -11,12 +11,12 @@ const getCellTypeOptions = () => [
 /**
  * Sidebar controls for one column's cell type and optional text value.
  *
- * @param {Object}   root0
- * @param {Object}   root0.column        Column definition for the label.
- * @param {number}   root0.index         Column index within the row.
- * @param {Object}   root0.cell          Current cell state for this column.
- * @param {Function} root0.onSetCellType Updates only the cell type.
- * @param {Function} root0.onUpdateCell  Merges partial cell attribute changes.
+ * @param {Object}                                     root0
+ * @param {Object}                                     root0.column        Column definition for the label.
+ * @param {number}                                     root0.index         Column index within the row.
+ * @param {Object}                                     root0.cell          Current cell state for this column.
+ * @param {( index: number, type: string ) => void}    root0.onSetCellType Updates only the cell type.
+ * @param {( index: number, changes: Object ) => void} root0.onUpdateCell  Merges partial cell attribute changes.
  */
 export default function InspectorCell( {
 	column,

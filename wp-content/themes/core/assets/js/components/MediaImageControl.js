@@ -32,16 +32,16 @@ const missingMessageStyle = {
  * from the media library (featured-image-style UI). Loads attachment data via
  * `useBlockMedia`; pass only `mediaId` from block attributes.
  *
- * @param {Object}        props
- * @param {number|string} props.mediaId        Attachment ID, or 0 when empty (coerced like `useBlockMedia`).
- * @param {Function}      props.onSelect       Called with the selected media object from MediaUpload.
- * @param {Function}      props.onRemove       Called when the user removes the image.
- * @param {string}        [props.label]        Visual label for the control.
- * @param {string[]}      [props.allowedTypes] Passed to MediaUpload.
- * @param {string}        [props.chooseLabel]  Empty-state button text.
- * @param {string}        [props.replaceLabel] Replace flow label and button text.
- * @param {string}        [props.removeLabel]  Remove button text.
- * @param {string}        [props.missingLabel] Shown when the ID is set but the attachment cannot be loaded.
+ * @param {Object}                    props
+ * @param {number|string}             props.mediaId        Attachment ID, or 0 when empty (coerced like `useBlockMedia`).
+ * @param {( media: Object ) => void} props.onSelect       Called with the selected media object from MediaUpload.
+ * @param {() => void}                props.onRemove       Called when the user removes the image.
+ * @param {string}                    [props.label]        Visual label for the control.
+ * @param {string[]}                  [props.allowedTypes] Passed to MediaUpload.
+ * @param {string}                    [props.chooseLabel]  Empty-state button text.
+ * @param {string}                    [props.replaceLabel] Replace flow label and button text.
+ * @param {string}                    [props.removeLabel]  Remove button text.
+ * @param {string}                    [props.missingLabel] Shown when the ID is set but the attachment cannot be loaded.
  */
 export default function MediaImageControl( {
 	mediaId,
