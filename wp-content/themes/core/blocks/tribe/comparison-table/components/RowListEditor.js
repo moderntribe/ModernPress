@@ -21,18 +21,18 @@ import SortableRowItem from './SortableRowItem';
 /**
  * Sortable list of comparison rows with section drag support and add-row actions.
  *
- * @param {Object}      props
- * @param {Array}       props.rows                  Editor row objects derived from inner blocks.
- * @param {Array}       props.columns               Table column definitions.
- * @param {string}      props.selectedRowClientId   Client id of the selected row block.
- * @param {Function}    props.onSelectRow           Selects a row block in the editor.
- * @param {Function}    props.onDeleteRow           Removes a row by client id.
- * @param {Function}    props.onAddRow              Inserts a new feature row.
- * @param {Function}    props.onAddCategory         Inserts a new category row.
- * @param {Object|null} props.draggingSectionBounds Active category section bounds while dragging.
- * @param {Function}    props.onRowDragStart        Notifies parent when row drag begins.
- * @param {Function}    props.onRowDragEnd          Notifies parent when row drag ends.
- * @param {Function}    props.onRowDragCancel       Notifies parent when row drag is cancelled.
+ * @param {Object}                       props
+ * @param {Array}                        props.rows                  Editor row objects derived from inner blocks.
+ * @param {Array}                        props.columns               Table column definitions.
+ * @param {string}                       props.selectedRowClientId   Client id of the selected row block.
+ * @param {( clientId: string ) => void} props.onSelectRow           Selects a row block in the editor.
+ * @param {( clientId: string ) => void} props.onDeleteRow           Removes a row by client id.
+ * @param {() => void}                   props.onAddRow              Inserts a new feature row.
+ * @param {() => void}                   props.onAddCategory         Inserts a new category row.
+ * @param {Object|null}                  props.draggingSectionBounds Active category section bounds while dragging.
+ * @param {( event: Object ) => void}    props.onRowDragStart        Notifies parent when row drag begins.
+ * @param {( event: Object ) => void}    props.onRowDragEnd          Notifies parent when row drag ends.
+ * @param {() => void}                   props.onRowDragCancel       Notifies parent when row drag is cancelled.
  */
 export default function RowListEditor( {
 	rows,

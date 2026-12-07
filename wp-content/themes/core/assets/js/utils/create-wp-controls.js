@@ -44,8 +44,8 @@ const GROUPS_WITH_PANEL = [ 'default', 'styles' ];
 /**
  * Whether the control's current value should apply its class/style ("active").
  *
- * @param {Object} control - Control config.
- * @param {*}      value   - Current attribute value.
+ * @param {Object}  control - Control config.
+ * @param {unknown} value   - Current attribute value.
  * @return {boolean} True if the control value is active.
  */
 const isControlValueActive = ( control, value ) => {
@@ -73,8 +73,8 @@ const isControlValueActive = ( control, value ) => {
 /**
  * Class name(s) this control contributes when its value is active.
  *
- * @param {Object} control - Control config.
- * @param {*}      value   - Current attribute value.
+ * @param {Object}  control - Control config.
+ * @param {unknown} value   - Current attribute value.
  * @return {string[]} Class names to apply.
  */
 const getClassesForControl = ( control, value ) => {
@@ -374,10 +374,10 @@ const applyEditorBlockProps = createHigherOrderComponent(
 /**
  * Renders the appropriate WP control (Toggle, Number, Select) from config.
  *
- * @param {Object}   control       - Control config.
- * @param {Object}   attributes    - Block attributes.
- * @param {Function} setAttributes - Block setAttributes.
- * @return {*} Control component or null.
+ * @param {Object}                         control       - Control config.
+ * @param {Object}                         attributes    - Block attributes.
+ * @param {( attributes: Object ) => void} setAttributes - Block setAttributes.
+ * @return {Element|null} Control component or null.
  */
 const determineControlToRender = ( control, attributes, setAttributes ) => {
 	switch ( control.type ) {

@@ -4,15 +4,15 @@ import { PanelBody, SelectControl, ToggleControl } from '@wordpress/components';
 /**
  * Sidebar panel for table-wide settings.
  *
- * @param {Object}   root0
- * @param {boolean}  root0.showFooterCtas             Whether CTA rows are rendered.
- * @param {Function} root0.onChangeShowFooterCtas     Updates the CTA visibility flag.
- * @param {string}   root0.ctaPlacement               Where column CTAs are rendered.
- * @param {Function} root0.onChangeCtaPlacement       Updates the CTA placement.
- * @param {boolean}  root0.mobileCardView             Whether mobile card layout is enabled.
- * @param {Function} root0.onChangeMobileCardView     Updates the mobile card layout flag.
- * @param {boolean}  root0.mobileCardCarousel         Whether mobile cards render as a carousel.
- * @param {Function} root0.onChangeMobileCardCarousel Updates the mobile carousel flag.
+ * @param {Object}                     root0
+ * @param {boolean}                    root0.showFooterCtas             Whether CTA rows are rendered.
+ * @param {( value: boolean ) => void} root0.onChangeShowFooterCtas     Updates the CTA visibility flag.
+ * @param {string}                     root0.ctaPlacement               Where column CTAs are rendered.
+ * @param {( value: string ) => void}  root0.onChangeCtaPlacement       Updates the CTA placement.
+ * @param {boolean}                    root0.mobileCardView             Whether mobile card layout is enabled.
+ * @param {( value: boolean ) => void} root0.onChangeMobileCardView     Updates the mobile card layout flag.
+ * @param {boolean}                    root0.mobileCardCarousel         Whether mobile cards render as a carousel.
+ * @param {( value: boolean ) => void} root0.onChangeMobileCardCarousel Updates the mobile carousel flag.
  */
 export default function TableSettingsPanel( {
 	showFooterCtas,

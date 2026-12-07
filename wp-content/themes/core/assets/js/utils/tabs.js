@@ -28,7 +28,7 @@ const handleResize = () => {
  *
  * @description conditionally (based on width) copy tab content
  *
- * @param {*} block
+ * @param {HTMLElement} block
  */
 const maybeMoveTabContent = ( block ) => {
 	const tabEls = block.querySelectorAll( '[role="tab"]' );
@@ -103,7 +103,7 @@ const initializeTabBlocks = () => {
  *
  * @description handle keyboard events within the tablist
  *
- * @param {*} e
+ * @param {Object} e
  */
 const handleTabListKeyDown = ( e ) => {
 	if ( ! config.keyEvents.includes( e.key ) ) {
@@ -214,7 +214,7 @@ const switchTabs = ( targetTabButton ) => {
  *
  * @description handle click events on a tab
  *
- * @param {*} e
+ * @param {Object} e
  */
 const handleTabClick = ( e ) =>
 	e.delegateTarget.getAttribute( 'aria-selected' ) === 'false'

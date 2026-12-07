@@ -29,14 +29,14 @@ import './editor.pcss';
 /**
  * Sortable tab row for drag-and-drop reordering (vertical tab list).
  *
- * @param {Object}   root0
- * @param {Object}   root0.tab
- * @param {number}   root0.index
- * @param {string}   root0.currentActiveTabInstanceId
- * @param {Function} root0.onSelectTab
- * @param {Function} root0.onUpdateTitle
- * @param {Function} root0.onUpdateContent
- * @param {Function} root0.onDeleteTab
+ * @param {Object}                                                  root0
+ * @param {Object}                                                  root0.tab
+ * @param {number}                                                  root0.index
+ * @param {string}                                                  root0.currentActiveTabInstanceId
+ * @param {( id: string ) => void}                                  root0.onSelectTab
+ * @param {( value: string, clientId: string ) => void}             root0.onUpdateTitle
+ * @param {( value: string, clientId: string ) => void}             root0.onUpdateContent
+ * @param {( index: number, id: string, clientId: string ) => void} root0.onDeleteTab
  */
 function SortableVerticalTab( {
 	tab,

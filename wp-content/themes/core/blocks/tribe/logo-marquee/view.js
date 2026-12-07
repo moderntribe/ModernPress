@@ -20,7 +20,7 @@ const state = {
  *
  * @description set animation properties for the marquee
  *
- * @param {*} marquee
+ * @param {HTMLElement} marquee
  */
 const setAnimationProperties = ( marquee ) => {
 	// get width of wrapper
@@ -49,7 +49,7 @@ const setAnimationProperties = ( marquee ) => {
  *
  * @description creates cloned elements and hides them from screen readers
  *
- * @param {*} wrapper
+ * @param {HTMLElement} wrapper
  */
 const createClones = ( wrapper ) => {
 	const elements = wrapper.querySelectorAll( '.gallery-item:not(.cloned)' );
@@ -70,7 +70,7 @@ const createClones = ( wrapper ) => {
  *
  * @description determines if we need to add more elements to the wrapper to fill the screen by checking the max-content wrapper against the window width
  *
- * @param {*} marquee
+ * @param {HTMLElement} marquee
  */
 const checkWrapperWidth = ( marquee ) => {
 	// we need at least 2 "widths" of elements to create the effect properly
