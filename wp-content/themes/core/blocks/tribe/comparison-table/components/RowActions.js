@@ -4,9 +4,9 @@ import { Button, Flex, FlexItem } from '@wordpress/components';
 /**
  * Footer actions for inserting new category and feature rows.
  *
- * @param {Object}   root0
- * @param {Function} root0.onAddCategory Inserts a new category row.
- * @param {Function} root0.onAddRow      Inserts a new feature row.
+ * @param {Object}     root0
+ * @param {() => void} root0.onAddCategory Inserts a new category row.
+ * @param {() => void} root0.onAddRow      Inserts a new feature row.
  */
 export default function RowActions( { onAddCategory, onAddRow } ) {
 	return (

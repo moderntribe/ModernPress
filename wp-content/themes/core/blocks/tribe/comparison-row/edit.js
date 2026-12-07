@@ -13,10 +13,10 @@ import './editor.pcss';
  * Sidebar-only editor for a comparison row. Canvas output is hidden; row content
  * is managed through inspector panels and the parent table's row list.
  *
- * @param {Object}   root0
- * @param {Object}   root0.attributes    Row block attributes.
- * @param {Function} root0.setAttributes Updates row block attributes.
- * @param {Object}   root0.context       Parent-provided column context.
+ * @param {Object}                         root0
+ * @param {Object}                         root0.attributes    Row block attributes.
+ * @param {( attributes: Object ) => void} root0.setAttributes Updates row block attributes.
+ * @param {Object}                         root0.context       Parent-provided column context.
  */
 export default function Edit( { attributes, setAttributes, context } ) {
 	const { rowType, label, cells } = attributes;
