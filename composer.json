@@ -67,11 +67,11 @@
 			"type": "package",
 			"package": {
 				"name": "moderntribe/tribe_embed",
-				"version": "2.0.0",
+				"version": "2.1.0",
 				"type": "wordpress-plugin",
 				"dist": {
 					"type": "zip",
-					"url": "https://github.com/moderntribe/tribe-embeds/releases/download/v2.0/tribe-embed.2.0.0.zip"
+					"url": "https://github.com/moderntribe/tribe-embeds/releases/download/v2.1.0-beta/tribe-embed.2.1.0.zip"
 				},
 				"require": {
 					"ffraenz/private-composer-installer": "^5.0"
