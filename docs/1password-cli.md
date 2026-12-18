@@ -67,3 +67,25 @@ not defined, the 1Password CLI will default to the `Engineering` vault and the `
 
 When creating a project-specific 1Password vault be sure to follow the structure of the `MT-Composer-Auth` item in the
 Engineering vault. The structure of the `auth.template.json` file expects a specific 1Password item structure.
+
+> [!TIP]
+> **Vault or item names with spaces or special characters:** 1Password secret references only allow alphanumeric
+> characters, `-`, `_` and `.` in vault and item names. If a name contains anything else, use the vault or item **ID**
+> instead (for `OP_VAULT`, `OP_ITEM` and in `auth.template.json`).
+>
+> ```bash
+> # List vaults with their IDs
+> op vault list
+>
+> # Get a vault ID by name
+> op vault get "My Client Vault" --format json | jq -r '.id'
+>
+> # List items in a vault with their IDs
+> op item list --vault <vault-id>
+>
+> # Get an item ID by name
+> op item get "My Client Item" --vault <vault-id> --format json | jq -r '.id'
+> ```
+>
+> You can also find the IDs in the 1Password app: right-click the item and choose **Copy Item UUID** (for a vault, use
+> **Copy Vault UUID** from the vault's menu in the sidebar).
