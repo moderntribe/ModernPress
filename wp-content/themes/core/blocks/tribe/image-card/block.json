@@ -8,6 +8,10 @@
 	"icon": "format-image",
 	"description": "A card with a prominent image element",
 	"attributes": {
+		"imageAspectRatio": {
+			"type": "string",
+			"default": ""
+		},
 		"mediaId": {
 			"type": "number",
 			"default": 0
@@ -43,7 +47,7 @@
 	},
 	"supports": {
 		"html": false,
-		"alignCustom": [ "wide", "grid", "full" ],
+		"align": [ "wide", "grid", "full" ],
 		"spacing": {
 			"margin": true,
 			"padding": false

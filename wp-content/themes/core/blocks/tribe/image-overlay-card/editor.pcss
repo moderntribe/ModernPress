@@ -4,9 +4,12 @@
  *
  * ------------------------------------------------------------------------- */
 
-.wp-block-tribe-image-overlay-card,
-.wp-block-tribe-image-overlay-card > div {
+.wp-block-tribe-image-overlay-card:not(.b-image-overlay-card--custom-aspect-ratio):not(:has(> div > .b-image-overlay-card--custom-aspect-ratio)) {
 	height: 100%;
+
+	> div {
+		height: 100%;
+	}
 }
 
 /* -------------------------------------------------------------------------
